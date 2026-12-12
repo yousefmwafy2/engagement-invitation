@@ -79,7 +79,7 @@ function openInvite(){
   if(prompt) prompt.style.display='none';
   if(button) button.style.display='none';
   if(intro){intro.classList.add('playing');intro.style.display='flex';}
-  if(music){music.volume=0.65;const p=music.play();if(p&&p.catch)p.catch(()=>{const b=document.getElementById('musicToggle');if(b)b.textContent='♫ Tap to play music';});}
+  if(music){music.currentTime=25;music.volume=0.65;const p=music.play();if(p&&p.catch)p.catch(()=>{const b=document.getElementById('musicToggle');if(b)b.textContent='♫ Tap to play music';});}
   window.scrollTo(0,0);
   // Envelope opens, floral drawing animates, then invitation details appear.
   setTimeout(()=>{
